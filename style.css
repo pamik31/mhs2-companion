@@ -1,0 +1,298 @@
+
+:root {
+  --bg: #10141d;
+  --panel: #1b2230;
+  --panel2: #252f40;
+  --gold: #e6ae4b;
+  --red: #b84b43;
+  --text: #f2f2f2;
+  --muted: #a6b0c0;
+  --border: #344052;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  background: #171d28;
+  border-bottom: 1px solid var(--border);
+  padding: 16px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-icon {
+  font-size: 34px;
+}
+
+h1 {
+  font-size: 18px;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.header small {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.status {
+  font-size: 11px;
+  color: #7de0a1;
+}
+
+main {
+  width: min(1100px, 94%);
+  margin: auto;
+}
+
+.hero {
+  margin-top: 24px;
+  padding: 45px 25px;
+  border-radius: 18px;
+  background:
+    linear-gradient(90deg, #171d29ee, #171d2966),
+    url("https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200")
+    center/cover;
+  border: 1px solid var(--border);
+}
+
+.hero h2 {
+  font-size: clamp(28px, 5vw, 46px);
+  color: var(--gold);
+  margin: 8px 0;
+}
+
+.hero p {
+  color: var(--muted);
+}
+
+.eyebrow {
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.stat {
+  background: var(--panel);
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.stat strong {
+  display: block;
+  font-size: 28px;
+  color: var(--gold);
+}
+
+.stat span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.navigation {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 10px 0 18px;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+.nav-btn, .action-btn {
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: var(--text);
+  padding: 11px 15px;
+  border-radius: 9px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.nav-btn.active, .action-btn {
+  background: var(--gold);
+  color: #171717;
+  border-color: var(--gold);
+}
+
+#content {
+  min-height: 380px;
+  margin: 10px 0 30px;
+}
+
+.section-title {
+  color: var(--gold);
+  margin: 15px 0;
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+input, select {
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 12px;
+  min-width: 0;
+}
+
+.toolbar input {
+  flex: 1;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 12px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.card h3 {
+  color: var(--gold);
+  margin: 0 0 10px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.tag {
+  display: inline-block;
+  background: var(--panel2);
+  border-radius: 6px;
+  padding: 5px 8px;
+  margin: 3px;
+  font-size: 11px;
+}
+
+.check-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 12px;
+  margin-bottom: 8px;
+}
+
+.check-row input {
+  accent-color: var(--gold);
+}
+
+.gene-board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  max-width: 480px;
+  margin: 20px auto;
+}
+
+.gene-cell {
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  background: var(--panel);
+  border: 1px solid var(--gold);
+  border-radius: 10px;
+  padding: 5px;
+}
+
+.gene-cell select {
+  width: 100%;
+  font-size: 12px;
+  padding: 7px;
+}
+
+.result {
+  background: var(--panel2);
+  border-radius: 10px;
+  padding: 15px;
+  margin: 15px 0;
+}
+
+.progress {
+  height: 10px;
+  background: #343e4e;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background: var(--gold);
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+@media(max-width: 600px) {
+  .header {
+    padding: 12px;
+  }
+
+  .hero {
+    padding: 30px 18px;
+  }
+
+  .stats {
+    gap: 6px;
+  }
+
+  .stat {
+    padding: 13px 5px;
+  }
+
+  .stat strong {
+    font-size: 23px;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+    }
