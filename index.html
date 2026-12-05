@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151923">
+  <meta name="description" content="Monster Hunter Stories 2 Companion Database">
+  <title>MHS2 Companion</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <span class="brand-icon">🐉</span>
+      <div>
+        <h1>MHS2 COMPANION</h1>
+        <small>WINGS OF RUIN DATABASE</small>
+      </div>
+    </div>
+    <span id="connection" class="status">Checking...</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">MONSTER HUNTER STORIES 2</p>
+      <h2>Hunter's Archive</h2>
+      <p>Your ultimate Monstie companion.</p>
+    </section>
+
+    <section class="stats">
+      <div class="stat">
+        <strong id="monstieCount">0</strong>
+        <span>Monsties</span>
+      </div>
+      <div class="stat">
+        <strong id="geneCount">0</strong>
+        <span>Genes</span>
+      </div>
+      <div class="stat">
+        <strong id="ownedCount">0</strong>
+        <span>Collected</span>
+      </div>
+    </section>
+
+    <nav class="navigation" id="navigation">
+      <button class="nav-btn active" data-page="dashboard">🏠 Home</button>
+      <button class="nav-btn" data-page="monsties">🐉 Monsties</button>
+      <button class="nav-btn" data-page="monsters">👹 Monsters</button>
+      <button class="nav-btn" data-page="genes">🧬 Genes</button>
+      <button class="nav-btn" data-page="eggs">🥚 Eggs</button>
+      <button class="nav-btn" data-page="weapons">⚔️ Weapons</button>
+      <button class="nav-btn" data-page="armor">🛡️ Armor</button>
+      <button class="nav-btn" data-page="items">🎒 Items</button>
+      <button class="nav-btn" data-page="collection">📋 Collection</button>
+      <button class="nav-btn" data-page="builder">🔮 Gene Builder</button>
+      <button class="nav-btn" data-page="builds">⭐ Builds</button>
+    </nav>
+
+    <section id="content" aria-live="polite">
+      <p>Loading database...</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>MHS2 COMPANION v1.0</p>
+    <small>Unofficial fan-made companion project.</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
