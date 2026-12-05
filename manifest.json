@@ -1,0 +1,21 @@
+
+{
+  "id": "./",
+  "name": "MHS2 Companion",
+  "short_name": "MHS2",
+  "description": "Monster Hunter Stories 2 Companion Database",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#10141d",
+  "theme_color": "#151923",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
